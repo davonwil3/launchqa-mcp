@@ -1,5 +1,7 @@
 # LaunchQA MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-davonwil3-launchqa-mcp-6b40cb00/badge.svg)](https://www.tensorblock.co/mcp/servers/github-davonwil3-launchqa-mcp-6b40cb00)
+
 This repository contains the connection docs and plugin configuration for the LaunchQA MCP server. LaunchQA is an AI QA engineer that tests websites and web apps before launch. The server lets your AI coding tool read confirmed findings, pick up fixes you've approved, and record what it changed.
 
 LaunchQA hosts the server over Streamable HTTP. It's available in LaunchQA early-access beta workspaces. This repository doesn't contain the server's source code.
