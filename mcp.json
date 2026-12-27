@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "launchqa": {
+      "url": "https://launchqa.io/api/v1/mcp",
+      "headers": {
+        "Authorization": "Bearer ${LAUNCHQA_MCP_TOKEN}"
+      }
+    }
+  }
+}
