@@ -1,0 +1,34 @@
+{
+  "name": "launchqa",
+  "displayName": "LaunchQA",
+  "version": "1.0.0",
+  "description": "Connect to the hosted LaunchQA MCP server to read website QA findings and work on approved fixes.",
+  "author": {
+    "name": "Davon Wilson",
+    "email": "hello@launchqa.io"
+  },
+  "homepage": "https://launchqa.io/docs/mcp?utm_source=mcp-directory&utm_medium=referral&utm_campaign=mcp-listings",
+  "repository": "https://github.com/davonwil3/launchqa-mcp",
+  "keywords": [
+    "mcp",
+    "qa",
+    "testing",
+    "website-testing",
+    "launchqa"
+  ],
+  "logo": "assets/logo.png",
+  "mcpServers": "./mcp.json",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "LAUNCHQA_MCP_TOKEN": {
+        "type": "string",
+        "title": "LaunchQA MCP token",
+        "description": "Create a token in LaunchQA under Settings, Integrations, Coding assistants."
+      }
+    },
+    "required": [
+      "LAUNCHQA_MCP_TOKEN"
+    ]
+  }
+}
